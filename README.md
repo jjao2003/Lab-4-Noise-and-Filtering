@@ -1,0 +1,1 @@
+This MATLAB script, titled "Noise and Filtering," is designed to demonstrate the effects of different types of image noise and compare the performance of linear (mean/Gaussian) and non-linear (median) filters in suppressing them.
